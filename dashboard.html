@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mini Banking System - Dashboard</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div id="dashboard-section">
+        <nav>
+            <div class="nav-container">
+                <h1>Mini Bank</h1>
+                <ul>
+                    <li><a href="#" id="nav-dashboard">Dashboard</a></li>
+                    <li><a href="#" id="nav-logout">Logout</a></li>
+                </ul>
+            </div>
+        </nav>
+
+        <div class="container">
+            <div id="dashboard-content">
+                <div class="card">
+                    <h3>Balance Enquiry</h3>
+                    <p id="balance">₹0</p>
+                </div>
+
+                <div class="card">
+                    <h3>Deposit Amount</h3>
+                    <input type="number" id="deposit-amount" placeholder="Enter amount" min="0.01" step="0.01">
+                    <button id="deposit-btn">Deposit</button>
+                    <div id="deposit-error" class="error"></div>
+                </div>
+
+                <div class="card">
+                    <h3>Withdraw Amount</h3>
+                    <input type="number" id="withdraw-amount" placeholder="Enter amount" min="0.01" step="0.01">
+                    <button id="withdraw-btn">Withdraw</button>
+                    <div id="withdraw-error" class="error"></div>
+                </div>
+
+                <div class="card">
+                    <h3>Transfer Money</h3>
+                    <input type="text" id="receiver-username" placeholder="Receiver Username">
+                    <input type="number" id="transfer-amount" placeholder="Amount" min="0.01" step="0.01">
+                    <button id="transfer-btn">Transfer</button>
+                    <div id="transfer-error" class="error"></div>
+                </div>
+
+                <div class="card">
+                    <h3>Transaction History</h3>
+                    <div id="transaction-list"></div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script src="dashboard.js"></script>
+</body>
+</html>
